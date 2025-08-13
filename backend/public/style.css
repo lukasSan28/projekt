@@ -1,38 +1,141 @@
-
+/* Globálny štýl */
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Segoe UI', sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #f4f4f4;
+    background: url('/background.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #f8f8f8;
 }
-header {
-    background-color: #333;
-    color: white;
-    padding: 15px;
+
+/* Nadpis */
+h1 {
     text-align: center;
+    font-size: 3rem;
+    color: #ffcc80;
+    margin-top: 2rem;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
 }
-nav button {
-    margin: 5px;
-    padding: 10px 20px;
-    border: none;
-    background-color: #555;
+
+/* Navigačné tlačidlá */
+.nav {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.nav button {
+    margin: 0.5rem;
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    background-color: #ff5722;
     color: white;
+    border: none;
+    border-radius: 30px;
     cursor: pointer;
-    border-radius: 5px;
+    transition: background 0.3s ease;
 }
-nav button:hover {
-    background-color: #777;
+
+.nav button:hover {
+    background-color: #e64a19;
 }
+
+/* Sekcie */
 .section {
-    padding: 20px;
+    margin: 2rem auto;
+    max-width: 800px;
+    background: rgba(0, 0, 0, 0.75);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
 }
+
+/* Skrytá sekcia */
 .hidden {
     display: none;
 }
-.menu-item, .order {
-    background: white;
-    padding: 10px;
-    margin: 10px 0;
-    border-radius: 5px;
-    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+
+/* Karty jedál */
+.card {
+    border: 1px solid rgba(255,255,255,0.1);
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    cursor: pointer;
+    transition: background 0.3s;
 }
+
+.card:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.card small {
+    color: #ccc;
+}
+
+.allergen-list {
+    margin-top: 0.5rem;
+    font-size: 14px;
+    color: #ff9999;
+}
+
+/* Objednávky */
+.order-card {
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 10px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    background-color: rgba(255,255,255,0.05);
+}
+
+.order-card select {
+    margin-top: 0.5rem;
+    padding: 0.5rem;
+    border-radius: 6px;
+    border: none;
+}
+
+.food-image {
+    width: 100%;
+    max-width: 300px;
+    margin-top: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+.item-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.item-row select,
+.item-row input {
+    padding: 0.5rem;
+    border-radius: 6px;
+    border: none;
+    flex: 1;
+}
+
+form button[type="button"] {
+    margin-top: 1rem;
+    background-color: #4caf50;
+}
+
+form button[type="button"]:hover {
+    background-color: #388e3c;
+}
+.remove-item-btn {
+    background: none;
+    border: none;
+    color: #ff6666;
+    font-size: 1.2rem;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.remove-item-btn:hover {
+    color: #ff0000;
+}
+
+

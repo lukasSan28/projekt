@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <title>Reštaurácia U Dobrotky</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<h1>Reštaurácia Dobrotky</h1>
+
+<div class="nav">
+    <button onclick="showSection('menuSection')">🍽️ Menu</button>
+    <button onclick="showSection('ordersSection')">📦 Objednávky</button>
+    <button onclick="showSection('allergensSection')">⚠️ Alergény</button>
+</div>
+
+<div id="menuSection" class="section">
+    <h2>Jedálny lístok</h2>
+    <div id="menu"></div>
+
+    <h3>Vytvoriť objednávku</h3>
+    <form id="orderForm">
+        <input type="text" id="userName" placeholder="Tvoje meno" required>
+        <input type="text" id="userPhone" placeholder="Telefónne číslo" required>
+        <input type="text" id="userAddress" placeholder="Adresa" required>
+
+        <div id="items"></div>
+
+        <button type="button" onclick="addItem()">➕ Pridať jedlo</button>
+        <button type="submit">🛒 Objednať</button>
+    </form>
+</div>
+
+<div id="ordersSection" class="section hidden">
+    <h2>Objednávky</h2>
+    <div id="orders"></div>
+</div>
+
+<div id="allergensSection" class="section hidden">
+    <h2>Alergény</h2>
+    <ul id="allergenList"></ul>
+</div>
+
+<script src="/script.js"></script>
+</body>
+</html>
